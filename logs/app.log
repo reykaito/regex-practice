@@ -1,0 +1,28 @@
+2026-11-02T08:01:12Z INFO  server: started on port 8080
+2026-11-02T08:01:12Z INFO  db: connected in 41ms
+2026-11-02T08:15:40Z INFO  shop: order ORD-1001 placed
+2026-11-02T08:47:03Z WARN  db: slow query took 1250ms
+2026-11-02T09:12:40Z ERROR mailer: send to dana.reyes@example.com failed
+2026-11-02T09:12:41Z INFO  mailer: retry 1 of 3
+2026-11-02T09:12:47Z INFO  mailer: sent after 6012ms
+2026-11-02T10:03:11Z INFO  shop: order ORD-1002 placed
+2026-11-02T10:30:55Z WARN  disk: usage at 81%
+2026-11-02T11:20:02Z ERROR shop: payment declined for ORD-1003
+2026-11-02T11:20:30Z INFO  shop: order ORD-1003 placed
+2026-11-02T12:05:19Z WARN  db: slow query took 2310ms
+2026-11-02T13:44:08Z INFO  shop: order ORD-1004 placed
+2026-11-02T14:02:51Z ERROR checkout: timeout after 30000ms
+2026-11-02T14:02:52Z ERROR checkout: timeout after 30000ms
+2026-11-02T14:10:00Z INFO  server: config reloaded
+2026-11-02T15:31:26Z WARN  disk: usage at 84%
+2026-11-02T16:18:47Z ERROR mailer: send to ken.ito@example.org failed
+2026-11-02T16:18:48Z INFO  mailer: retry 1 of 3
+2026-11-02T16:18:58Z ERROR mailer: send to ken.ito@example.org failed
+2026-11-02T16:18:59Z INFO  mailer: retry 2 of 3
+2026-11-02T16:19:09Z INFO  mailer: sent after 21004ms
+2026-11-02T17:02:33Z INFO  shop: order ORD-1005 placed
+2026-11-02T17:45:10Z WARN  db: slow query took 980ms
+2026-11-02T18:30:00Z INFO  server: nightly backup started
+2026-11-02T18:42:17Z INFO  server: nightly backup done in 737s
+2026-11-02T19:05:51Z WARN  disk: usage at 88%
+2026-11-02T20:00:00Z INFO  server: stopping
